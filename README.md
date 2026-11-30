@@ -1,6 +1,6 @@
 # Reader
 
-Reader is a Java library for collecting manga series and volume data from publisher catalogs. It is part of Livrerian and is designed to be embedded in other Java projects.
+Reader is an open-source Java library for extracting structured data on manga series and volumes from publisher catalogs. It is part of Livrerian and can be used as a dependency in other Java projects.
 
 ## Project status
 
@@ -37,3 +37,8 @@ To also build the optional JAR with bundled dependencies, run `mvn clean package
 ## Contributing to v2
 
 Create topic branches from `rewrite/reader-v2` and target that branch when opening pull requests. Keep each pull request focused on one change.
+
+## License
+
+Reader is open-source software released under the [MIT License](LICENSE).
+You can use it in personal and commercial projects.
