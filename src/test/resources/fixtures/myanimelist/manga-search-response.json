@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "node": {
+        "id": 119161,
+        "title": "Spy x Family",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/219741.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/219741l.jpg"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 136660,
+        "title": "Spy x Family: Kazoku no Shouzou",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/248768.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/248768l.jpg"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 165445,
+        "title": "Gekijouban Spy x Family Code: White",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/298262.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/298262l.jpg"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 125130,
+        "title": "Shihou Yuugi: Endou Tatsuya Tanpenshuu",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/228206.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/228206l.webp"
+        }
+      }
+    }
+  ],
+  "paging": {}
+}

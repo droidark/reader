@@ -1,4 +1,4 @@
-package com.livrerian.reader.model.client.myanimelist;
+package com.livrerian.reader.client.myanimelist;
 
 /**
  * Maps MyAnimeList API responses to Reader's models,

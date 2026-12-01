@@ -1,4 +1,4 @@
-package com.livrerian.reader.model.client.myanimelist;
+package com.livrerian.reader.client.myanimelist;
 
 /**
  * Provides access to the MyAnimeList API for searching manga

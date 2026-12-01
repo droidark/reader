@@ -1,4 +1,4 @@
-package com.livrerian.reader.model.client.myanimelist;
+package com.livrerian.reader.client.myanimelist;
 
 /**
  * Represents a manga candidate returned by a MyAnimeList search,

@@ -1,4 +1,4 @@
-package com.livrerian.reader.model.client.myanimelist.response;
+package com.livrerian.reader.client.myanimelist.response;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 

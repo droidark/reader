@@ -1,0 +1,55 @@
+{
+  "id": 119161,
+  "title": "Spy x Family",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/3/219741.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/219741l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Spy x Family",
+    "ja": "SPY×FAMILY"
+  },
+  "start_date": "2019-03-25",
+  "synopsis": "For the agent known as \"Twilight,\" no order is too tall if it is for the sake of peace. Operating as Westalis' master spy, Twilight works tirelessly to prevent extremists from sparking a war with neighboring country Ostania. For his latest mission, he must investigate Ostanian politician Donovan Desmond by infiltrating his son's school: the prestigious Eden Academy. Thus, the agent faces the most difficult task of his career: get married, have a child, and play family.\n\nTwilight, or \"Loid Forger,\" quickly adopts the unassuming orphan Anya to play the role of a six-year-old daughter and prospective Eden Academy student. For a wife, he comes across Yor Briar, an absent-minded office worker who needs a pretend partner of her own to impress her friends. However, Loid is not the only one with a hidden nature. Yor moonlights as the lethal assassin \"Thorn Princess.\" For her, marrying Loid creates the perfect cover. Meanwhile, Anya is not the ordinary girl she appears to be; she is an esper, the product of secret experiments that allow her to read minds. Although she uncovers their true identities, Anya is thrilled that her new parents are cool secret agents! She would never tell them, of course. That would ruin the fun.\n\nUnder the guise of \"The Forgers,\" the spy, the assassin, and the esper must act as a family while carrying out their own agendas. Although these liars and misfits are only playing parts, they soon find that family is about far more than blood relations.\n\n[Written by MAL Rewrite]",
+  "media_type": "manga",
+  "status": "currently_publishing",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 53,
+      "name": "Childcare"
+    },
+    {
+      "id": 4,
+      "name": "Comedy"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
+    }
+  ],
+  "num_volumes": 0,
+  "num_chapters": 0,
+  "authors": [
+    {
+      "node": {
+        "id": 3543,
+        "first_name": "Tatsuya",
+        "last_name": "Endou"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 1209,
+        "name": "Shounen Jump+"
+      }
+    }
+  ]
+}
